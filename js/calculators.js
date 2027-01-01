@@ -1,32 +1,121 @@
-export function toggleGstRows(supplyNature) {
-  const intraRows = document.getElementById("gst-intra-rows");
-  const interRow = document.getElementById("gst-inter-row");
-  if (!intraRows || !interRow) return;
+document.addEventListener("DOMContentLoaded", () => {
+  const formatINR = (num, decimals = 2) =>
+    "₹" +
+    Number(num).toLocaleString("en-IN", {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals,
+    });
 
-  const isInter = supplyNature === "inter";
-  intraRows.classList.toggle("hidden", isInter);
-  interRow.classList.toggle("hidden", !isInter);
-}
+  // ---------------- GST CALCULATOR ----------------
+  const gstAmount = document.getElementById("gstAmount");
+  const gstRate = document.getElementById("gstRate");
+  const gstMode = document.getElementById("gstMode");
+  const gstSupplyType = document.getElementById("gstSupplyType");
 
-// FY 2025-26 (AY 2026-27) New Regime: 87A rebate up to ₹12L taxable (₹12.75L gross w/ ₹75k std deduction)
-export function calcNewRegimeTax(grossIncome, isSalaried = true) {
-  const taxable = Math.max(0, grossIncome - (isSalaried ? 75000 : 0));
-  if (taxable <= 1200000) return 0;
+  const rowCgst = document.getElementById("rowCgst");
+  const rowSgst = document.getElementById("rowSgst");
+  const rowIgst = document.getElementById("rowIgst");
 
-  let tax = 0;
-  let rem = taxable;
-  for (const [width, rate] of [
-    [400000, 0],
-    [400000, 0.05],
-    [400000, 0.10],
-    [400000, 0.15],
-    [400000, 0.20],
-    [Infinity, 0.30],
-  ]) {
-    const part = Math.min(rem, width);
-    tax += part * rate;
-    rem -= part;
-    if (rem <= 0) break;
+  function calculateGST() {
+    const amount = parseFloat(gstAmount.value) || 0;
+    const rate = parseFloat(gstRate.value) || 0;
+    const mode = gstMode.value;
+    const supply = gstSupplyType.value;
+
+    let base = 0;
+    let totalGst = 0;
+    let total = 0;
+
+    if (mode === "exclusive") {
+      base = amount;
+      totalGst = (base * rate) / 100;
+      total = base + totalGst;
+    } else {
+      total = amount;
+      base = total / (1 + rate / 100);
+      totalGst = total - base;
+    }
+
+    document.getElementById("gstBaseOut").textContent = formatINR(base);
+    document.getElementById("gstTotalOut").textContent = formatINR(total);
+
+    if (supply === "intra") {
+      rowCgst.classList.remove("hidden");
+      rowSgst.classList.remove("hidden");
+      rowIgst.classList.add("hidden");
+      document.getElementById("gstCgstOut").textContent = formatINR(totalGst / 2);
+      document.getElementById("gstSgstOut").textContent = formatINR(totalGst / 2);
+    } else {
+      rowCgst.classList.add("hidden");
+      rowSgst.classList.add("hidden");
+      rowIgst.classList.remove("hidden");
+      document.getElementById("gstIgstOut").textContent = formatINR(totalGst);
+    }
   }
-  return Math.round(tax * 1.04);
-}
+
+  [gstAmount, gstRate, gstMode, gstSupplyType].forEach((el) => {
+    if (el) el.addEventListener("input", calculateGST);
+  });
+
+  // -------- INCOME TAX CALCULATOR (FY 2025-26 / AY 2026-27 NEW REGIME) --------
+  const grossIncomeEl = document.getElementById("grossIncome");
+  const isSalariedEl = document.getElementById("isSalaried");
+
+  function calculateIncomeTax() {
+    const gross = Math.max(0, parseFloat(grossIncomeEl.value) || 0);
+    const stdDeduction = isSalariedEl.checked ? 75000 : 0;
+    const taxable = Math.max(0, gross - stdDeduction);
+
+    // FY 2025-26 New Regime Slabs
+    let slabTax = 0;
+    const slabs = [
+      { limit: 400000, rate: 0 },
+      { limit: 800000, rate: 0.05 },
+      { limit: 1200000, rate: 0.1 },
+      { limit: 1600000, rate: 0.15 },
+      { limit: 2000000, rate: 0.2 },
+      { limit: 2400000, rate: 0.25 },
+      { limit: Infinity, rate: 0.3 },
+    ];
+
+    let prevLimit = 0;
+    for (const slab of slabs) {
+      if (taxable > prevLimit) {
+        const chunk = Math.min(taxable, slab.limit) - prevLimit;
+        slabTax += chunk * slab.rate;
+        prevLimit = slab.limit;
+      } else {
+        break;
+      }
+    }
+
+    // Section 87A Rebate (up to ₹12,00,000 taxable income) + Marginal Relief
+    let relief = 0;
+    if (taxable <= 1200000) {
+      relief = slabTax;
+    } else {
+      const excessIncome = taxable - 1200000;
+      if (slabTax > excessIncome) {
+        relief = slabTax - excessIncome;
+      }
+    }
+
+    const taxAfterRelief = Math.max(0, slabTax - relief);
+    const cess = taxAfterRelief * 0.04;
+    const totalTax = Math.round(taxAfterRelief + cess);
+
+    document.getElementById("taxableIncomeOut").textContent = formatINR(taxable, 0);
+    document.getElementById("slabTaxOut").textContent = formatINR(Math.round(slabTax), 0);
+    document.getElementById("rebateOut").textContent = "- " + formatINR(Math.round(relief), 0);
+    document.getElementById("cessOut").textContent = formatINR(Math.round(cess), 0);
+    document.getElementById("totalTaxOut").textContent = formatINR(totalTax, 0);
+  }
+
+  [grossIncomeEl, isSalariedEl].forEach((el) => {
+    if (el) el.addEventListener("input", calculateIncomeTax);
+  });
+
+  // Initial calculations on load
+  calculateGST();
+  calculateIncomeTax();
+});
