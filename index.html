@@ -497,22 +497,13 @@
     </div>
   </section>
 
-  <!-- Contact, Office Map & Small Location Image Section -->
-  <section id="contact" class="py-16 bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">Office Location &amp; Contact</h2>
-        <p class="text-slate-600 mt-2">Visit our Bagmugaliya, Bhopal office or reach out directly via WhatsApp or Telegram.</p>
-      </div>
-
-      <div class="grid lg:grid-cols-12 gap-8 items-start">
-        <!-- Left Column: Address + Small Location Image + Embedded Google Map -->
+  <!-- Left Column: Address + Small Location Image + Embedded Google Map -->
         <div class="lg:col-span-6 space-y-5">
           <!-- Address + Small Office Location Photo Card -->
-          <div class="p-4 sm:p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200 flex items-center gap-4 card-dark-navy">
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200 flex items-start gap-4 card-dark-navy">
             <!-- Small Location Thumbnail (clickable to zoom) -->
-            <button type="button" class="lightbox-trigger shrink-0 group relative w-24 h-24 sm:w-28 sm:h-24 rounded-xl overflow-hidden border border-[#2B5B84]/30 bg-white shadow-xs focus:outline-none" data-src="assets/images/office-location.jpg" data-title="K A A S & COMPANY — Bagmugaliya, Bhopal Office">
-              <img src="assets/images/office-location.jpg" alt="K A A S & COMPANY Office Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='assets/images/signboard-logo.jpg'" />
+            <button type="button" class="lightbox-trigger shrink-0 group relative w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden border border-[#2B5B84]/30 bg-white shadow-xs focus:outline-none" data-src="assets/images/office-location.jpg" data-title="K A A S & COMPANY — 1st Floor, Shri Krishna Arcade, D-5, Bhopal">
+              <img src="assets/images/office-location.jpg" alt="K A A S & COMPANY Office Location" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='assets/images/signboard-logo.jpg'" />
               <span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-[#0B1F3A]/80 text-[10px] text-white font-medium">Zoom</span>
             </button>
 
@@ -520,25 +511,43 @@
               <span class="inline-block text-[11px] uppercase tracking-wider font-bold text-[#2B5B84]">Bhopal Office</span>
               <h3 class="font-bold text-[#0B1F3A] text-base leading-snug">K A A S &amp; COMPANY</h3>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Bagmugaliya, Bhopal, Madhya Pradesh
+                1st Floor, Shri Krishna Arcade, D-5,<br />
+                Bagsewaniya, Sant Ashram Nagar,<br />
+                BHEL Sangam Colony, Bagmugaliya,<br />
+                Bhopal, Madhya Pradesh 462043
               </p>
-              <a href="https://maps.google.com/?q=Bagmugaliya,+Bhopal,+Madhya+Pradesh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-[#2B5B84] hover:text-[#0B1F3A] underline pt-0.5">
+              <a href="https://maps.app.goo.gl/uj7vTA6bQAix3wvG7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-[#2B5B84] hover:text-[#0B1F3A] underline pt-1">
                 Get Directions on Google Maps ↗
               </a>
             </div>
           </div>
 
-          <!-- Embedded Google Map -->
+          <!-- Embedded Map Centered on Shri Krishna Arcade, D-5 -->
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
             <iframe
-              title="K A A S & COMPANY — Bagmugaliya, Bhopal Map"
-              src="https://maps.google.com/maps?q=Bagmugaliya,+Bhopal,+Madhya+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              title="K A A S & COMPANY — Shri Krishna Arcade, D-5, Bagmugaliya, Bhopal"
+              src="https://maps.google.com/maps?q=Shri+Krishna+Arcade,+D-5,+Bagsewaniya,+Sant+Ashram+Nagar,+BHEL+Sangam+Colony,+Bagmugaliya,+Bhopal,+Madhya+Pradesh+462043&t=&z=17&ie=UTF8&iwloc=&output=embed"
               class="w-full h-64 border-0"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen>
             </iframe>
           </div>
+
+          <!-- Direct Contact + Telegram QR Row -->
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#F4F8FC] border border-[#2B5B84]/20 flex flex-wrap items-center justify-between gap-4">
+            <div class="space-y-1">
+              <span class="block text-xs font-semibold text-[#2B5B84]">Phone / WhatsApp / Telegram</span>
+              <a href="tel:+919669546064" class="text-lg font-bold text-[#0B1F3A] hover:text-[#2B5B84] transition">+91 96695 46064</a>
+              <p class="text-xs text-slate-500">Mon – Sat • 10:00 AM – 7:00 PM</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="assets/images/telegram-qr.png" alt="Telegram QR Code" class="w-16 h-16 rounded-lg border border-slate-200 bg-white p-1 object-contain" onerror="this.style.display='none'" />
+              <span class="text-[11px] text-slate-500 leading-tight max-w-[90px]">Scan for Telegram</span>
+            </div>
+          </div>
+        </div>
+
 
           <!-- Direct Contact + Telegram QR Row -->
           <div class="p-4 sm:p-5 rounded-2xl bg-[#F4F8FC] border border-[#2B5B84]/20 flex flex-wrap items-center justify-between gap-4">
