@@ -84,5 +84,35 @@ document.addEventListener("DOMContentLoaded", () => {
       const url = `https://wa.me/919669546064?text=${encodeURIComponent(text)}`;
       window.open(url, "_blank", "noopener,noreferrer");
     });
+    // Direct WhatsApp & Telegram Inquiry Form
+  const queryForm = document.getElementById("whatsappQueryForm");
+  const sendTelegramBtn = document.getElementById("sendTelegramBtn");
+
+  function buildInquiryText() {
+    const name = document.getElementById("clientName").value.trim();
+    const topic = document.getElementById("clientTopic").value;
+    const msg = document.getElementById("clientMessage").value.trim();
+    return `Hello K A A S & COMPANY,\nName: ${name}\nSubject: ${topic}\nQuery: ${msg}`;
+  }
+
+  if (queryForm) {
+    // WhatsApp submit
+    queryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = buildInquiryText();
+      const url = `https://wa.me/919669546064?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    // Telegram button click
+    if (sendTelegramBtn) {
+      sendTelegramBtn.addEventListener("click", () => {
+        if (!queryForm.reportValidity()) return;
+        const text = buildInquiryText();
+        const url = `https://t.me/+919669546064?text=${encodeURIComponent(text)}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    }
+  }
   }
 });
