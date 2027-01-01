@@ -260,69 +260,64 @@
     </div>
   </section>
 
-  <!-- ICAI Credentials & Certificates (White Background) -->
+ <!-- ICAI Credentials & Certificates (4 PNG Certificates) -->
   <section id="credentials" class="py-16 bg-white">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="mb-10">
         <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2A47] navy-heading">ICAI Credentials &amp; Certificates</h2>
-        <p class="text-slate-600 mt-2">Click any certificate to inspect the full image or open the PDF document.</p>
+        <p class="text-slate-600 mt-2">Click any certificate to view the full-resolution image.</p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Certificate 1 -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Certificate 1: Membership -->
         <div class="bg-white rounded-2xl border border-[#C5DCF2] overflow-hidden shadow-sm flex flex-col hover-lift">
-          <button type="button" class="lightbox-trigger block w-full h-52 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">
-            <img src="assets/images/cert-cop.jpg" alt="Certificate of Practice" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          <button type="button" class="lightbox-trigger block w-full h-48 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-membership.png" data-title="ICAI Certificate of Membership">
+            <img src="assets/images/cert-membership.png" alt="Certificate of Membership" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          </button>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-[#0F2A47] text-base">Certificate of Membership</h3>
+              <p class="text-xs text-slate-500 mt-1">Issued by The Institute of Chartered Accountants of India</p>
+            </div>
+            <div class="mt-4">
+              <button type="button" class="lightbox-trigger w-full py-2.5 rounded-lg bg-[#1E4E79] text-white text-xs font-bold hover:bg-[#0F2A47] transition" data-src="assets/images/cert-membership.png" data-title="ICAI Certificate of Membership">View Full Certificate</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 2: COP -->
+        <div class="bg-white rounded-2xl border border-[#C5DCF2] overflow-hidden shadow-sm flex flex-col hover-lift">
+          <button type="button" class="lightbox-trigger block w-full h-48 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-cop.png" data-title="ICAI Certificate of Practice (COP)">
+            <img src="assets/images/cert-cop.png" alt="Certificate of Practice" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
           </button>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-bold text-[#0F2A47] text-base">Certificate of Practice (COP)</h3>
               <p class="text-xs text-slate-500 mt-1">Issued by The Institute of Chartered Accountants of India</p>
             </div>
-            <div class="mt-4 flex gap-2">
-              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FB] text-[#1E4E79] text-xs font-bold hover:bg-[#dcebfb] transition" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">View Image</button>
-              <a href="assets/pdfs/cert-cop.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#1E4E79] text-white text-xs font-bold hover:bg-[#0F2A47] transition">Open PDF</a>
+            <div class="mt-4">
+              <button type="button" class="lightbox-trigger w-full py-2.5 rounded-lg bg-[#2E6DA4] text-white text-xs font-bold hover:bg-[#1E4E79] transition" data-src="assets/images/cert-cop.png" data-title="ICAI Certificate of Practice (COP)">View Full Certificate</button>
             </div>
           </div>
         </div>
 
-        <!-- Certificate 2 -->
+        <!-- Certificate 3: Public Finance -->
         <div class="bg-white rounded-2xl border border-[#C5DCF2] overflow-hidden shadow-sm flex flex-col hover-lift">
-          <button type="button" class="lightbox-trigger block w-full h-52 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">
-            <img src="assets/images/cert-public-finance.jpg" alt="Public Finance Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          <button type="button" class="lightbox-trigger block w-full h-48 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-public-finance.png" data-title="Public Finance & Government Accounting">
+            <img src="assets/images/cert-public-finance.png" alt="Public Finance Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
           </button>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-bold text-[#0F2A47] text-base">Public Finance &amp; Govt. Accounting</h3>
               <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course</p>
             </div>
-            <div class="mt-4 flex gap-2">
-              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FB] text-[#1E4E79] text-xs font-bold hover:bg-[#dcebfb] transition" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">View Image</button>
-              <a href="assets/pdfs/cert-public-finance.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#2E6DA4] text-white text-xs font-bold hover:bg-[#1E4E79] transition">Open PDF</a>
+            <div class="mt-4">
+              <button type="button" class="lightbox-trigger w-full py-2.5 rounded-lg bg-[#1E4E79] text-white text-xs font-bold hover:bg-[#0F2A47] transition" data-src="assets/images/cert-public-finance.png" data-title="Public Finance & Government Accounting">View Full Certificate</button>
             </div>
           </div>
         </div>
 
-        <!-- Certificate 3 -->
-        <div class="bg-white rounded-2xl border border-[#C5DCF2] overflow-hidden shadow-sm flex flex-col hover-lift">
-          <button type="button" class="lightbox-trigger block w-full h-52 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">
-            <img src="assets/images/cert-gst-professional.jpg" alt="GST Professional Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
-          </button>
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <h3 class="font-bold text-[#0F2A47] text-base">GST Professional Certification</h3>
-              <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course on Goods &amp; Services Tax</p>
-            </div>
-            <div class="mt-4 flex gap-2">
-              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FB] text-[#1E4E79] text-xs font-bold hover:bg-[#dcebfb] transition" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">View Image</button>
-              <a href="assets/pdfs/cert-gst-professional.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#1E4E79] text-white text-xs font-bold hover:bg-[#0F2A47] transition">Open PDF</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- Certificate 4: GST -->
+        <!-- Certificate 4: GST -->
         <div class="bg-white rounded-2xl border border-[#C5DCF2] overflow-hidden shadow-sm flex flex-col hover-lift">
           <button type="button" class="lightbox-trigger block w-full h-48 bg-[#EBF3FB] overflow-hidden focus:outline-none" data-src="assets/images/cert-gst-professional.png" data-title="Certificate Course on GST">
             <img src="assets/images/cert-gst-professional.png" alt="GST Professional Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
@@ -340,7 +335,6 @@
       </div>
     </div>
   </section>
-
   <!-- Full-Coloured Light Navy Client Calculators Section -->
   <section id="calculators" class="py-16 navy-hero-bg">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
