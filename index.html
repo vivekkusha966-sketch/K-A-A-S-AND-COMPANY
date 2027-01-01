@@ -4,57 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>K A A S &amp; COMPANY | Chartered Accountants, Bhopal</title>
-  <meta name="description" content="K A A S &amp; COMPANY, Chartered Accountants in Bagmugaliya, Bhopal. Accounting, Audit, Taxation, and Corporate Compliance services." />
+  <meta name="description" content="K A A S &amp; COMPANY, Chartered Accountants in Bagmugaliya, Bhopal. Audit &amp; Assurance, Income Tax, GST, Accounting, and Corporate Compliance." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-white text-slate-800 antialiased">
 
   <!-- ICAI Compliance Disclaimer Modal -->
-  <div id="icaiModal" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0F2942] text-white font-bold text-sm">CA</span>
-        <h2 id="modalTitle" class="text-xl font-bold text-[#0F2942]">Disclaimer &amp; Confirmation</h2>
-      </div>
-      <p class="text-sm text-slate-600 leading-relaxed mb-4">
-        As per the guidelines of the <strong>Institute of Chartered Accountants of India (ICAI)</strong>, Chartered Accountants are not permitted to solicit work or advertise. By clicking <strong>"I Agree"</strong>, you acknowledge that:
-      </p>
-      <ul class="text-sm text-slate-600 space-y-2 list-disc pl-5 mb-6">
-        <li>You are accessing this website of your own accord to obtain general information about <strong>K A A S &amp; COMPANY</strong>.</li>
-        <li>There has been no advertisement, personal communication, solicitation, or inducement of any sort from the firm or its members.</li>
-        <li>The information and calculators provided here are for general informational purposes only and do not constitute professional advice.</li>
-      </ul>
-      <div class="flex flex-col sm:flex-row gap-3 justify-end">
-        <a href="https://www.icai.org" class="px-4 py-2.5 text-center rounded-lg border border-slate-300 text-slate-600 text-sm font-medium hover:bg-slate-100 transition">Decline</a>
-        <button id="agreeBtn" class="px-6 py-2.5 rounded-lg bg-[#0F2942] text-white text-sm font-semibold hover:bg-[#173d61] transition">I Agree &amp; Continue</button>
+  <div id="icaiModal" class="fixed inset-0 z-50 flex items-center justify-center bg-[#0B1F3A]/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="navy-dual-bar"></div>
+      <div class="p-6 sm:p-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-[#0B1F3A] text-white font-bold text-sm tracking-wide shadow-sm">CA</span>
+          <div>
+            <h2 id="modalTitle" class="text-xl font-bold text-[#0B1F3A]">Disclaimer &amp; Confirmation</h2>
+            <p class="text-xs text-[#2B5B84] font-medium">ICAI Website Guidelines Compliance</p>
+          </div>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+          Under the rules of the <strong>Institute of Chartered Accountants of India (ICAI)</strong>, Chartered Accountants are not permitted to solicit work or advertise. By clicking <strong>"I Agree &amp; Continue"</strong>, you confirm that:
+        </p>
+        <ul class="text-sm text-slate-600 space-y-2 list-disc pl-5 mb-6">
+          <li>You are visiting this website voluntarily for general information about <strong>K A A S &amp; COMPANY</strong>.</li>
+          <li>There has been no advertisement, personal communication, solicitation, or inducement from the firm or its members.</li>
+          <li>All content and calculators on this site are for general informational purposes only and do not constitute formal professional advice.</li>
+        </ul>
+        <div class="flex flex-col sm:flex-row gap-3 justify-end">
+          <a href="https://www.icai.org" class="px-4 py-2.5 text-center rounded-lg border border-slate-300 text-slate-600 text-sm font-medium hover:bg-slate-50 transition">Decline</a>
+          <button id="agreeBtn" class="px-6 py-2.5 rounded-lg bg-[#0B1F3A] text-white text-sm font-semibold hover:bg-[#2B5B84] transition">I Agree &amp; Continue</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+  <!-- Top Utility Info Strip -->
+  <div class="bg-[#0B1F3A] text-slate-200 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#7FB3E3]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Bagmugaliya, Bhopal, Madhya Pradesh
+        </span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline">Mon – Sat: 10:00 AM – 7:00 PM</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919669546064" class="hover:text-white transition font-medium">+91 96695 46064</a>
+        <a href="https://wa.me/919669546064" target="_blank" rel="noopener noreferrer" class="text-[#93C5FD] hover:text-white transition font-medium">WhatsApp</a>
+        <a href="https://t.me/+919669546064" target="_blank" rel="noopener noreferrer" class="text-[#93C5FD] hover:text-white transition font-medium">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 py-3 flex items-center justify-between">
       <a href="#top" class="flex items-center gap-3">
-        <img src="assets/images/signboard-logo.jpg" alt="K A A S & COMPANY Logo" class="h-10 w-10 rounded-lg object-cover border border-slate-200" onerror="this.style.display='none'" />
+        <img src="assets/images/signboard-logo.jpg" alt="K A A S & COMPANY Logo" class="h-11 w-11 rounded-lg object-cover border border-slate-200" onerror="this.style.display='none'" />
         <div>
-          <span class="block text-base sm:text-lg font-bold tracking-tight text-[#0F2942] leading-tight">K A A S &amp; COMPANY</span>
-          <span class="block text-xs font-medium text-teal-700">Chartered Accountants</span>
+          <span class="block text-lg font-extrabold tracking-tight leading-tight">
+            <span class="text-[#0B1F3A]">K A A S</span> <span class="text-[#2B5B84]">&amp; COMPANY</span>
+          </span>
+          <span class="block text-[11px] uppercase tracking-widest font-semibold text-slate-500">Chartered Accountants</span>
         </div>
       </a>
 
       <!-- Desktop Menu -->
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-        <a href="#about" class="hover:text-[#0F2942] transition">About</a>
-        <a href="#services" class="hover:text-[#0F2942] transition">Services</a>
-        <a href="#credentials" class="hover:text-[#0F2942] transition">Credentials</a>
-        <a href="#calculators" class="hover:text-[#0F2942] transition">Calculators</a>
-        <a href="#due-dates" class="hover:text-[#0F2942] transition">Due Dates</a>
-        <a href="#contact" class="px-4 py-2 rounded-lg bg-[#0F2942] text-white hover:bg-[#173d61] transition">Contact</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#about" class="hover:text-[#2B5B84] transition">About</a>
+        <a href="#services" class="hover:text-[#2B5B84] transition">Practice Areas</a>
+        <a href="#credentials" class="hover:text-[#2B5B84] transition">Credentials</a>
+        <a href="#calculators" class="hover:text-[#2B5B84] transition">Calculators</a>
+        <a href="#due-dates" class="hover:text-[#2B5B84] transition">Due Dates</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-[#0B1F3A] text-white hover:bg-[#2B5B84] transition font-semibold">Contact &amp; Map</a>
       </nav>
 
       <!-- Mobile Menu Button -->
-      <button id="menuToggle" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle Menu">
+      <button id="menuToggle" class="md:hidden p-2 rounded-lg text-[#0B1F3A] hover:bg-[#EBF3FA]" aria-label="Toggle Menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
@@ -62,48 +89,73 @@
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 text-sm font-medium">
-      <a href="#about" class="block py-2 text-slate-700 hover:text-[#0F2942]">About</a>
-      <a href="#services" class="block py-2 text-slate-700 hover:text-[#0F2942]">Services</a>
-      <a href="#credentials" class="block py-2 text-slate-700 hover:text-[#0F2942]">Credentials &amp; Certificates</a>
-      <a href="#calculators" class="block py-2 text-slate-700 hover:text-[#0F2942]">GST &amp; Tax Calculators</a>
-      <a href="#due-dates" class="block py-2 text-slate-700 hover:text-[#0F2942]">Statutory Due Dates</a>
-      <a href="#contact" class="block py-2 text-teal-700 font-semibold">Contact Office</a>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 text-sm font-medium">
+      <a href="#about" class="block py-2 px-2 rounded-lg text-slate-700 hover:bg-[#F4F8FC] hover:text-[#0B1F3A]">About Firm</a>
+      <a href="#services" class="block py-2 px-2 rounded-lg text-slate-700 hover:bg-[#F4F8FC] hover:text-[#0B1F3A]">Practice Areas</a>
+      <a href="#credentials" class="block py-2 px-2 rounded-lg text-slate-700 hover:bg-[#F4F8FC] hover:text-[#0B1F3A]">ICAI Credentials</a>
+      <a href="#calculators" class="block py-2 px-2 rounded-lg text-slate-700 hover:bg-[#F4F8FC] hover:text-[#0B1F3A]">GST &amp; Tax Calculators</a>
+      <a href="#due-dates" class="block py-2 px-2 rounded-lg text-slate-700 hover:bg-[#F4F8FC] hover:text-[#0B1F3A]">Statutory Due Dates</a>
+      <a href="#contact" class="block py-2 px-2 rounded-lg text-[#2B5B84] font-semibold hover:bg-[#F4F8FC]">Office Location &amp; Contact</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="top" class="bg-gradient-to-br from-white via-slate-50 to-teal-50/50 border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid md:grid-cols-12 gap-10 items-center">
-      <div class="md:col-span-7 space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold tracking-wide">
-          Bagmugaliya, Bhopal • Madhya Pradesh
+  <!-- Hero Section (Crisp White Background + Dark/Light Navy Highlights) -->
+  <section id="top" class="relative bg-white border-b border-slate-200 overflow-hidden">
+    <div class="hero-subtle-pattern absolute inset-0 pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBF3FA] border border-[#2B5B84]/20 text-[#0B1F3A] text-xs font-semibold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-[#2B5B84]"></span>
+          Chartered Accountants • Bagmugaliya, Bhopal
         </span>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F2942] leading-tight">
-          K A A S &amp; COMPANY
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+          <span class="text-[#0B1F3A]">K A A S</span> <span class="text-[#2B5B84]">&amp; COMPANY</span>
         </h1>
         <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-          Chartered Accountants providing statutory audit, direct and indirect taxation, accounting, and corporate compliance services from our Bagmugaliya, Bhopal office.
+          Dedicated Chartered Accountancy practice assisting individuals, businesses, and corporate entities with statutory audit, Income Tax, GST compliance, accounting, and regulatory advisory.
         </p>
+
         <div class="flex flex-wrap gap-3 pt-2">
-          <a href="https://wa.me/919669546064" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-700 text-white text-sm font-semibold hover:bg-teal-800 transition shadow-sm">
+          <a href="https://wa.me/919669546064" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0B1F3A] text-white text-sm font-semibold hover:bg-[#16355E] transition shadow-sm">
             WhatsApp: +91 96695 46064
           </a>
-          <a href="#calculators" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-slate-300 text-[#0F2942] text-sm font-semibold hover:bg-slate-100 transition">
+          <a href="#calculators" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#2B5B84] text-white text-sm font-semibold hover:bg-[#224A6D] transition shadow-sm">
             Tax &amp; GST Calculators
           </a>
-          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-100 transition">
-            Office Location
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-[#2B5B84]/40 text-[#0B1F3A] text-sm font-semibold hover:bg-[#F4F8FC] transition">
+            View Office Map
           </a>
+        </div>
+
+        <!-- Quick Highlights Row -->
+        <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg border-t border-slate-200">
+          <div>
+            <span class="block text-xs uppercase tracking-wide text-[#2B5B84] font-semibold">Practice</span>
+            <span class="text-sm font-bold text-[#0B1F3A]">Audit &amp; Tax</span>
+          </div>
+          <div>
+            <span class="block text-xs uppercase tracking-wide text-[#2B5B84] font-semibold">Compliance</span>
+            <span class="text-sm font-bold text-[#0B1F3A]">GST &amp; MCA</span>
+          </div>
+          <div>
+            <span class="block text-xs uppercase tracking-wide text-[#2B5B84] font-semibold">Office</span>
+            <span class="text-sm font-bold text-[#0B1F3A]">Bhopal, MP</span>
+          </div>
         </div>
       </div>
 
-      <div class="md:col-span-5">
-        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
-          <img src="assets/images/signboard-logo.jpg" alt="K A A S & COMPANY Signboard" class="w-full h-56 object-cover rounded-xl mb-4 bg-slate-100" />
-          <div class="flex items-center justify-between text-xs text-slate-500">
-            <span>Managing Partner: <strong class="text-slate-800">CA. Saroj Kumar Shah</strong></span>
-            <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-medium">ICAI Member</span>
+      <!-- Right Hero Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-lg card-dark-navy">
+          <img src="assets/images/signboard-logo.jpg" alt="K A A S & COMPANY Office Signboard" class="w-full h-56 object-cover rounded-xl mb-4 bg-slate-100 border border-slate-100" />
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <div>
+              <span class="block text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Managing Partner</span>
+              <span class="text-sm font-bold text-[#0B1F3A]">CA. Saroj Kumar Shah</span>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-[#EBF3FA] text-[#2B5B84] border border-[#2B5B84]/20 text-xs font-semibold">
+              ICAI Registered
+            </span>
           </div>
         </div>
       </div>
@@ -111,36 +163,40 @@
   </section>
 
   <!-- About & Partner Section -->
-  <section id="about" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="grid md:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-10 rounded-2xl border border-slate-200 shadow-sm">
-      <div class="md:col-span-4 flex flex-col items-center text-center">
-        <img src="assets/images/partner-photo.jpg" alt="CA. Saroj Kumar Shah" class="w-44 h-44 rounded-2xl object-cover border-2 border-slate-200 shadow-sm bg-slate-100 mb-4" />
-        <h3 class="text-lg font-bold text-[#0F2942]">CA. Saroj Kumar Shah</h3>
-        <p class="text-sm text-teal-700 font-medium">Managing Partner, FCA / ACA</p>
-        <a href="https://www.linkedin.com/in/ca-saroj-kumar-shah-b93928133" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F2942] hover:text-teal-700 underline">
-          LinkedIn Profile ↗
-        </a>
-      </div>
-      <div class="md:col-span-8 space-y-4">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">About the Firm</h2>
-        <p class="text-slate-600 leading-relaxed">
-          <strong>K A A S &amp; COMPANY</strong> is a Bhopal-based Chartered Accountancy firm operating from Bagmugaliya. The firm assists individuals, partnerships, MSMEs, and corporate entities with statutory compliance, financial reporting, direct tax filings, GST compliance, and regulatory advisory.
-        </p>
-        <p class="text-slate-600 leading-relaxed">
-          Led by <strong>CA. Saroj Kumar Shah</strong>, the practice emphasizes structured documentation, timely statutory adherence, and clear communication with clients.
-        </p>
-        <div class="grid sm:grid-cols-3 gap-4 pt-2">
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="block text-xs text-slate-500">Office Location</span>
-            <span class="font-semibold text-sm text-[#0F2942]">Bagmugaliya, Bhopal</span>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="block text-xs text-slate-500">Direct Contact</span>
-            <span class="font-semibold text-sm text-[#0F2942]">+91 96695 46064</span>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="block text-xs text-slate-500">Office Hours</span>
-            <span class="font-semibold text-sm text-[#0F2942]">Mon–Sat, 10 AM – 7 PM</span>
+  <section id="about" class="py-16 bg-[#F8FAFC] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-10 rounded-2xl border border-slate-200 shadow-sm card-light-navy">
+        <div class="md:col-span-4 flex flex-col items-center text-center">
+          <img src="assets/images/partner-photo.jpg" alt="CA. Saroj Kumar Shah" class="w-44 h-44 rounded-2xl object-cover border-2 border-[#2B5B84]/30 shadow-sm bg-slate-100 mb-4" />
+          <h3 class="text-lg font-bold text-[#0B1F3A]">CA. Saroj Kumar Shah</h3>
+          <p class="text-sm text-[#2B5B84] font-semibold">Managing Partner, Chartered Accountant</p>
+          <a href="https://www.linkedin.com/in/ca-saroj-kumar-shah-b93928133" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EBF3FA] text-xs font-semibold text-[#0B1F3A] hover:bg-[#0B1F3A] hover:text-white transition">
+            LinkedIn Profile ↗
+          </a>
+        </div>
+
+        <div class="md:col-span-8 space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">About the Firm</h2>
+          <p class="text-slate-600 leading-relaxed">
+            <strong>K A A S &amp; COMPANY</strong> is a Bhopal-based Chartered Accountancy firm located in Bagmugaliya. The firm delivers structured financial reporting, statutory audits, direct taxation, GST compliance, and corporate advisory services to individuals, partnership firms, MSMEs, and companies.
+          </p>
+          <p class="text-slate-600 leading-relaxed">
+            Under the leadership of <strong>CA. Saroj Kumar Shah</strong>, the practice upholds ethical ICAI standards, timely statutory adherence, and transparent documentation for every client engagement.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-[#F4F8FC] border border-[#2B5B84]/15">
+              <span class="block text-xs text-[#2B5B84] font-semibold">Location</span>
+              <span class="font-bold text-sm text-[#0B1F3A]">Bagmugaliya, Bhopal</span>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F4F8FC] border border-[#2B5B84]/15">
+              <span class="block text-xs text-[#2B5B84] font-semibold">Direct Contact</span>
+              <span class="font-bold text-sm text-[#0B1F3A]">+91 96695 46064</span>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F4F8FC] border border-[#2B5B84]/15">
+              <span class="block text-xs text-[#2B5B84] font-semibold">Office Hours</span>
+              <span class="font-bold text-sm text-[#0B1F3A]">Mon–Sat, 10 AM – 7 PM</span>
+            </div>
           </div>
         </div>
       </div>
@@ -148,124 +204,150 @@
   </section>
 
   <!-- Practice Areas / Services -->
-  <section id="services" class="py-14 bg-white border-y border-slate-200">
+  <section id="services" class="py-16 bg-white border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">Practice Areas</h2>
-        <p class="text-slate-600 mt-1">Core professional services offered in accordance with ICAI standards.</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">Practice Areas</h2>
+        <p class="text-slate-600 mt-2">Core professional services rendered in accordance with ICAI standards.</p>
       </div>
+
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Audit &amp; Assurance</h3>
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-dark-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-[#0B1F3A] text-lg mb-2">Audit &amp; Assurance</h3>
           <p class="text-sm text-slate-600 leading-relaxed">Statutory audits under the Companies Act, Tax Audits u/s 44AB, Internal Audits, and Concurrent Audits.</p>
         </div>
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Direct Taxation (Income Tax)</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">ITR preparation and filing, TDS returns, advance tax computation, and representation before tax authorities.</p>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-light-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#2B5B84] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-[#2B5B84] text-lg mb-2">Direct Taxation (Income Tax)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Income Tax Return filing, TDS returns, advance tax computation, and representation before tax authorities.</p>
         </div>
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Goods &amp; Services Tax (GST)</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">GST registration, monthly/quarterly return filings (GSTR-1, GSTR-3B, GSTR-9), reconciliation, and departmental notices.</p>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-dark-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-[#0B1F3A] text-lg mb-2">Goods &amp; Services Tax (GST)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">GST registration, monthly/quarterly returns (GSTR-1, GSTR-3B, GSTR-9), ITC reconciliation, and compliance.</p>
         </div>
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Corporate &amp; ROC Compliance</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Company and LLP incorporation, annual MCA filings, director KYC, and statutory register maintenance.</p>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-light-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#2B5B84] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="font-bold text-[#2B5B84] text-lg mb-2">Corporate &amp; ROC Compliance</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Company and LLP incorporation, annual MCA filings, director KYC, and statutory register upkeep.</p>
         </div>
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Accounting &amp; Bookkeeping</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Preparation of financial statements, ledger review, payroll structuring, and MIS reporting.</p>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-dark-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h3 class="font-bold text-[#0B1F3A] text-lg mb-2">Accounting &amp; Bookkeeping</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Financial statement preparation, ledger review, payroll compliance, and management reporting.</p>
         </div>
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="font-bold text-[#0F2942] text-lg mb-2">Public Finance &amp; Certification</h3>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md transition card-light-navy">
+          <div class="w-10 h-10 rounded-lg bg-[#EBF3FA] text-[#2B5B84] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-[#2B5B84] text-lg mb-2">Public Finance &amp; Certification</h3>
           <p class="text-sm text-slate-600 leading-relaxed">Net worth certificates, project reports for bank finance, and public finance / government accounting engagements.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Credentials & Certificates (Image Preview + PDF Download) -->
-  <section id="credentials" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="mb-10">
-      <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">ICAI Credentials &amp; Certificates</h2>
-      <p class="text-slate-600 mt-1">Click any certificate to inspect the full image or open the PDF document.</p>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-6">
-      <!-- Certificate 1 -->
-      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
-        <button type="button" class="cert-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">
-          <img src="assets/images/cert-cop.jpg" alt="Certificate of Practice" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
-        </button>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="font-bold text-[#0F2942] text-base">Certificate of Practice (COP)</h3>
-            <p class="text-xs text-slate-500 mt-1">Issued by The Institute of Chartered Accountants of India</p>
-          </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" class="cert-trigger flex-1 py-2 rounded-lg bg-slate-100 text-[#0F2942] text-xs font-semibold hover:bg-slate-200 transition" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">View Image</button>
-            <a href="assets/pdfs/cert-cop.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#0F2942] text-white text-xs font-semibold hover:bg-[#173d61] transition">Open PDF</a>
-          </div>
-        </div>
+  <!-- ICAI Credentials & Certificates -->
+  <section id="credentials" class="py-16 bg-[#F8FAFC] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">ICAI Credentials &amp; Certificates</h2>
+        <p class="text-slate-600 mt-2">Click any certificate to inspect the full image or open the PDF document.</p>
       </div>
 
-      <!-- Certificate 2 -->
-      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
-        <button type="button" class="cert-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">
-          <img src="assets/images/cert-public-finance.jpg" alt="Public Finance Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
-        </button>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="font-bold text-[#0F2942] text-base">Public Finance &amp; Govt. Accounting</h3>
-            <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course</p>
-          </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" class="cert-trigger flex-1 py-2 rounded-lg bg-slate-100 text-[#0F2942] text-xs font-semibold hover:bg-slate-200 transition" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">View Image</button>
-            <a href="assets/pdfs/cert-public-finance.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#0F2942] text-white text-xs font-semibold hover:bg-[#173d61] transition">Open PDF</a>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Certificate 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col card-dark-navy">
+          <button type="button" class="lightbox-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">
+            <img src="assets/images/cert-cop.jpg" alt="Certificate of Practice" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          </button>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-[#0B1F3A] text-base">Certificate of Practice (COP)</h3>
+              <p class="text-xs text-slate-500 mt-1">Issued by The Institute of Chartered Accountants of India</p>
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] text-xs font-semibold hover:bg-[#dce9f7] transition" data-src="assets/images/cert-cop.jpg" data-title="ICAI Certificate of Practice (COP)">View Image</button>
+              <a href="assets/pdfs/cert-cop.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#0B1F3A] text-white text-xs font-semibold hover:bg-[#2B5B84] transition">Open PDF</a>
+            </div>
           </div>
         </div>
-      </div>
 
-      <!-- Certificate 3 -->
-      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
-        <button type="button" class="cert-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">
-          <img src="assets/images/cert-gst-professional.jpg" alt="GST Professional Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
-        </button>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="font-bold text-[#0F2942] text-base">GST Professional Certification</h3>
-            <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course on Goods &amp; Services Tax</p>
+        <!-- Certificate 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col card-light-navy">
+          <button type="button" class="lightbox-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">
+            <img src="assets/images/cert-public-finance.jpg" alt="Public Finance Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          </button>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-[#2B5B84] text-base">Public Finance &amp; Govt. Accounting</h3>
+              <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course</p>
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] text-xs font-semibold hover:bg-[#dce9f7] transition" data-src="assets/images/cert-public-finance.jpg" data-title="Public Finance & Government Accounting">View Image</button>
+              <a href="assets/pdfs/cert-public-finance.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#2B5B84] text-white text-xs font-semibold hover:bg-[#0B1F3A] transition">Open PDF</a>
+            </div>
           </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" class="cert-trigger flex-1 py-2 rounded-lg bg-slate-100 text-[#0F2942] text-xs font-semibold hover:bg-slate-200 transition" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">View Image</button>
-            <a href="assets/pdfs/cert-gst-professional.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#0F2942] text-white text-xs font-semibold hover:bg-[#173d61] transition">Open PDF</a>
+        </div>
+
+        <!-- Certificate 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col card-dark-navy">
+          <button type="button" class="lightbox-trigger block w-full h-52 bg-slate-100 overflow-hidden focus:outline-none" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">
+            <img src="assets/images/cert-gst-professional.jpg" alt="GST Professional Certificate" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+          </button>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-[#0B1F3A] text-base">GST Professional Certification</h3>
+              <p class="text-xs text-slate-500 mt-1">ICAI Certificate Course on Goods &amp; Services Tax</p>
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button type="button" class="lightbox-trigger flex-1 py-2 rounded-lg bg-[#EBF3FA] text-[#0B1F3A] text-xs font-semibold hover:bg-[#dce9f7] transition" data-src="assets/images/cert-gst-professional.jpg" data-title="Certificate Course on GST">View Image</button>
+              <a href="assets/pdfs/cert-gst-professional.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 text-center rounded-lg bg-[#0B1F3A] text-white text-xs font-semibold hover:bg-[#2B5B84] transition">Open PDF</a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Calculators -->
-  <section id="calculators" class="py-16 bg-white border-y border-slate-200">
+  <!-- Client Calculators -->
+  <section id="calculators" class="py-16 bg-white border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">Client Calculators</h2>
-        <p class="text-slate-600 mt-1">Quick estimates for GST and FY 2025–26 (AY 2026–27) Income Tax under the New Regime.</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">Client Calculators</h2>
+        <p class="text-slate-600 mt-2">Quick estimates for GST and FY 2025–26 (AY 2026–27) New Regime Income Tax.</p>
       </div>
 
       <div class="grid lg:grid-cols-2 gap-8">
         <!-- GST Calculator -->
-        <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="text-xl font-bold text-[#0F2942] mb-5">GST Calculator</h3>
+        <div class="p-6 sm:p-8 rounded-2xl bg-[#F8FAFC] border border-slate-200 card-light-navy">
+          <h3 class="text-xl font-bold text-[#2B5B84] mb-5">GST Calculator</h3>
           <div class="space-y-4">
             <div>
               <label for="gstAmount" class="block text-xs font-semibold text-slate-600 mb-1">Amount (₹)</label>
-              <input id="gstAmount" type="number" min="0" value="10000" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+              <input id="gstAmount" type="number" min="0" value="10000" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none" />
             </div>
 
             <div class="grid grid-cols-2 gap-4">
               <div>
                 <label for="gstRate" class="block text-xs font-semibold text-slate-600 mb-1">GST Rate (%)</label>
-                <select id="gstRate" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none">
+                <select id="gstRate" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none">
                   <option value="5">5%</option>
                   <option value="12">12%</option>
                   <option value="18" selected>18%</option>
@@ -274,7 +356,7 @@
               </div>
               <div>
                 <label for="gstMode" class="block text-xs font-semibold text-slate-600 mb-1">Calculation Type</label>
-                <select id="gstMode" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none">
+                <select id="gstMode" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none">
                   <option value="exclusive" selected>GST Exclusive (Add GST)</option>
                   <option value="inclusive">GST Inclusive (Extract GST)</option>
                 </select>
@@ -283,7 +365,7 @@
 
             <div>
               <label for="gstSupplyType" class="block text-xs font-semibold text-slate-600 mb-1">Supply Type</label>
-              <select id="gstSupplyType" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none">
+              <select id="gstSupplyType" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none">
                 <option value="intra" selected>Intra-State (CGST + SGST)</option>
                 <option value="inter">Inter-State (IGST)</option>
               </select>
@@ -296,17 +378,17 @@
               </div>
               <div id="rowCgst" class="flex justify-between">
                 <span class="text-slate-500">CGST</span>
-                <span id="gstCgstOut" class="font-semibold text-teal-700">₹900.00</span>
+                <span id="gstCgstOut" class="font-semibold text-[#2B5B84]">₹900.00</span>
               </div>
               <div id="rowSgst" class="flex justify-between">
                 <span class="text-slate-500">SGST</span>
-                <span id="gstSgstOut" class="font-semibold text-teal-700">₹900.00</span>
+                <span id="gstSgstOut" class="font-semibold text-[#2B5B84]">₹900.00</span>
               </div>
               <div id="rowIgst" class="hidden flex justify-between">
                 <span class="text-slate-500">IGST</span>
-                <span id="gstIgstOut" class="font-semibold text-teal-700">₹1,800.00</span>
+                <span id="gstIgstOut" class="font-semibold text-[#2B5B84]">₹1,800.00</span>
               </div>
-              <div class="pt-2 border-t border-slate-200 flex justify-between text-base font-bold text-[#0F2942]">
+              <div class="pt-2 border-t border-slate-200 flex justify-between text-base font-bold text-[#0B1F3A]">
                 <span>Total Invoice Value</span>
                 <span id="gstTotalOut">₹11,800.00</span>
               </div>
@@ -314,19 +396,19 @@
           </div>
         </div>
 
-        <!-- Income Tax Calculator (FY 2025-26 / AY 2026-27 New Regime) -->
-        <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200">
-          <h3 class="text-xl font-bold text-[#0F2942] mb-1">Income Tax Calculator (FY 2025–26)</h3>
+        <!-- Income Tax Calculator -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-[#F8FAFC] border border-slate-200 card-dark-navy">
+          <h3 class="text-xl font-bold text-[#0B1F3A] mb-1">Income Tax Calculator (FY 2025–26)</h3>
           <p class="text-xs text-slate-500 mb-5">New Tax Regime (AY 2026–27) with updated Section 87A Rebate &amp; Marginal Relief.</p>
 
           <div class="space-y-4">
             <div>
               <label for="grossIncome" class="block text-xs font-semibold text-slate-600 mb-1">Annual Gross Income (₹)</label>
-              <input id="grossIncome" type="number" min="0" value="1275000" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+              <input id="grossIncome" type="number" min="0" value="1275000" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#0B1F3A] focus:outline-none" />
             </div>
 
             <div class="flex items-center gap-2">
-              <input id="isSalaried" type="checkbox" checked class="w-4 h-4 accent-teal-700 rounded" />
+              <input id="isSalaried" type="checkbox" checked class="w-4 h-4 accent-[#0B1F3A] rounded" />
               <label for="isSalaried" class="text-sm text-slate-700">Salaried / Pensioner (Apply ₹75,000 Standard Deduction)</label>
             </div>
 
@@ -341,13 +423,13 @@
               </div>
               <div class="flex justify-between">
                 <span class="text-slate-500">Sec 87A Rebate / Marginal Relief</span>
-                <span id="rebateOut" class="font-semibold text-teal-700">- ₹60,000</span>
+                <span id="rebateOut" class="font-semibold text-[#2B5B84]">- ₹60,000</span>
               </div>
               <div class="flex justify-between">
                 <span class="text-slate-500">Health &amp; Education Cess (4%)</span>
                 <span id="cessOut" class="font-semibold text-slate-800">₹0</span>
               </div>
-              <div class="pt-2 border-t border-slate-200 flex justify-between text-base font-bold text-[#0F2942]">
+              <div class="pt-2 border-t border-slate-200 flex justify-between text-base font-bold text-[#0B1F3A]">
                 <span>Estimated Total Tax</span>
                 <span id="totalTaxOut">₹0</span>
               </div>
@@ -360,107 +442,132 @@
   </section>
 
   <!-- Statutory Due Dates -->
-  <section id="due-dates" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-      <div>
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">Key Statutory Due Dates</h2>
-        <p class="text-slate-600 mt-1">Standard recurring compliance calendar (subject to official government extensions).</p>
+  <section id="due-dates" class="py-16 bg-[#F8FAFC] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">Key Statutory Due Dates</h2>
+          <p class="text-slate-600 mt-2">Standard recurring compliance calendar (subject to official government notifications).</p>
+        </div>
+        <div class="flex flex-wrap gap-2" id="dueFilterBtns">
+          <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold">All</button>
+          <button type="button" data-filter="gst" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">GST</button>
+          <button type="button" data-filter="tax" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">Income Tax / TDS</button>
+        </div>
       </div>
-      <div class="flex flex-wrap gap-2" id="dueFilterBtns">
-        <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#0F2942] text-white">All</button>
-        <button type="button" data-filter="gst" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">GST</button>
-        <button type="button" data-filter="tax" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">Income Tax / TDS</button>
-      </div>
-    </div>
 
-    <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
-      <table class="w-full text-left text-sm">
-        <thead class="bg-slate-50 border-b border-slate-200 text-xs uppercase text-slate-500">
-          <tr>
-            <th class="px-5 py-3.5">Due Date</th>
-            <th class="px-5 py-3.5">Compliance</th>
-            <th class="px-5 py-3.5">Category</th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-slate-200" id="dueDatesBody">
-          <tr data-category="tax">
-            <td class="px-5 py-3.5 font-semibold text-[#0F2942]">7th of every month</td>
-            <td class="px-5 py-3.5">Deposit of TDS / TCS deducted in the previous month</td>
-            <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-blue-50 text-blue-800 font-medium">TDS</span></td>
-          </tr>
-          <tr data-category="gst">
-            <td class="px-5 py-3.5 font-semibold text-[#0F2942]">11th of every month</td>
-            <td class="px-5 py-3.5">GSTR-1 (Monthly outward supplies return)</td>
-            <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-teal-50 text-teal-800 font-medium">GST</span></td>
-          </tr>
-          <tr data-category="gst">
-            <td class="px-5 py-3.5 font-semibold text-[#0F2942]">20th of every month</td>
-            <td class="px-5 py-3.5">GSTR-3B (Monthly summary return &amp; tax payment)</td>
-            <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-teal-50 text-teal-800 font-medium">GST</span></td>
-          </tr>
-          <tr data-category="tax">
-            <td class="px-5 py-3.5 font-semibold text-[#0F2942]">15 Jun / 15 Sep / 15 Dec / 15 Mar</td>
-            <td class="px-5 py-3.5">Quarterly Advance Tax Installments</td>
-            <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-blue-50 text-blue-800 font-medium">Income Tax</span></td>
-          </tr>
-          <tr data-category="tax">
-            <td class="px-5 py-3.5 font-semibold text-[#0F2942]">31st July (Annual)</td>
-            <td class="px-5 py-3.5">Income Tax Return (Non-Audit Assessees)</td>
-            <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-blue-50 text-blue-800 font-medium">Income Tax</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-[#0B1F3A] text-white text-xs uppercase tracking-wider">
+            <tr>
+              <th class="px-5 py-3.5">Due Date</th>
+              <th class="px-5 py-3.5">Compliance Requirement</th>
+              <th class="px-5 py-3.5">Category</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200" id="dueDatesBody">
+            <tr data-category="tax" class="hover:bg-[#F4F8FC] transition">
+              <td class="px-5 py-3.5 font-semibold text-[#0B1F3A]">7th of every month</td>
+              <td class="px-5 py-3.5 text-slate-700">Deposit of TDS / TCS deducted in the previous month</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0B1F3A]/10 text-[#0B1F3A] font-semibold">TDS</span></td>
+            </tr>
+            <tr data-category="gst" class="hover:bg-[#F4F8FC] transition">
+              <td class="px-5 py-3.5 font-semibold text-[#2B5B84]">11th of every month</td>
+              <td class="px-5 py-3.5 text-slate-700">GSTR-1 (Monthly outward supplies return)</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-[#EBF3FA] text-[#2B5B84] font-semibold">GST</span></td>
+            </tr>
+            <tr data-category="gst" class="hover:bg-[#F4F8FC] transition">
+              <td class="px-5 py-3.5 font-semibold text-[#2B5B84]">20th of every month</td>
+              <td class="px-5 py-3.5 text-slate-700">GSTR-3B (Monthly summary return &amp; tax payment)</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-[#EBF3FA] text-[#2B5B84] font-semibold">GST</span></td>
+            </tr>
+            <tr data-category="tax" class="hover:bg-[#F4F8FC] transition">
+              <td class="px-5 py-3.5 font-semibold text-[#0B1F3A]">15 Jun / 15 Sep / 15 Dec / 15 Mar</td>
+              <td class="px-5 py-3.5 text-slate-700">Quarterly Advance Tax Installments</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0B1F3A]/10 text-[#0B1F3A] font-semibold">Income Tax</span></td>
+            </tr>
+            <tr data-category="tax" class="hover:bg-[#F4F8FC] transition">
+              <td class="px-5 py-3.5 font-semibold text-[#0B1F3A]">31st July (Annual)</td>
+              <td class="px-5 py-3.5 text-slate-700">Income Tax Return (Non-Audit Assessees)</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0B1F3A]/10 text-[#0B1F3A] font-semibold">Income Tax</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="py-16 bg-white border-t border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10">
-      <div class="lg:col-span-5 space-y-5">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#0F2942]">Office &amp; Direct Contact</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Reach out via phone, WhatsApp, or Telegram to schedule an office appointment at our Bagmugaliya, Bhopal branch.
-        </p>
-
-        <div class="space-y-3 text-sm">
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="block text-xs text-slate-500">Office Address</span>
-            <span class="font-semibold text-[#0F2942]">K A A S &amp; COMPANY, Bagmugaliya, Bhopal, Madhya Pradesh</span>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="block text-xs text-slate-500">Phone / WhatsApp</span>
-            <a href="tel:+919669546064" class="font-semibold text-teal-700 hover:underline">+91 96695 46064</a>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-4 pt-2">
-          <a href="https://wa.me/919669546064" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-teal-700 text-white text-sm font-semibold hover:bg-teal-800 transition">
-            Message on WhatsApp
-          </a>
-          <a href="https://t.me/+919669546064" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-[#0F2942] text-white text-sm font-semibold hover:bg-[#173d61] transition">
-            Connect on Telegram
-          </a>
-        </div>
-
-        <div class="pt-2">
-          <p class="text-xs text-slate-500 mb-2">Scan for Telegram:</p>
-          <img src="assets/images/telegram-qr.png" alt="Telegram QR Code" class="w-32 h-32 rounded-xl border border-slate-200 p-1 bg-white object-contain" onerror="this.style.display='none'" />
-        </div>
+  <!-- Contact, Office Map & Small Location Image Section -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] navy-heading">Office Location &amp; Contact</h2>
+        <p class="text-slate-600 mt-2">Visit our Bagmugaliya, Bhopal office or reach out directly via WhatsApp or Telegram.</p>
       </div>
 
-      <!-- Quick WhatsApp Query Form -->
-      <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
-        <h3 class="text-lg font-bold text-[#0F2942] mb-1">Send a Quick Office Inquiry</h3>
-        <p class="text-xs text-slate-500 mb-5">Submitting opens a pre-filled WhatsApp message directly to +91 96695 46064.</p>
-        <form id="whatsappQueryForm" class="space-y-4">
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label for="clientName" class="block text-xs font-semibold text-slate-600 mb-1">Your Name</label>
-              <input id="clientName" type="text" required placeholder="Full Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Column: Address + Small Location Image + Embedded Google Map -->
+        <div class="lg:col-span-6 space-y-5">
+          <!-- Address + Small Office Location Photo Card -->
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200 flex items-center gap-4 card-dark-navy">
+            <!-- Small Location Thumbnail (clickable to zoom) -->
+            <button type="button" class="lightbox-trigger shrink-0 group relative w-24 h-24 sm:w-28 sm:h-24 rounded-xl overflow-hidden border border-[#2B5B84]/30 bg-white shadow-xs focus:outline-none" data-src="assets/images/office-location.jpg" data-title="K A A S & COMPANY — Bagmugaliya, Bhopal Office">
+              <img src="assets/images/office-location.jpg" alt="K A A S & COMPANY Office Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.src='assets/images/signboard-logo.jpg'" />
+              <span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-[#0B1F3A]/80 text-[10px] text-white font-medium">Zoom</span>
+            </button>
+
+            <div class="space-y-1 min-w-0">
+              <span class="inline-block text-[11px] uppercase tracking-wider font-bold text-[#2B5B84]">Bhopal Office</span>
+              <h3 class="font-bold text-[#0B1F3A] text-base leading-snug">K A A S &amp; COMPANY</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Bagmugaliya, Bhopal, Madhya Pradesh
+              </p>
+              <a href="https://maps.google.com/?q=Bagmugaliya,+Bhopal,+Madhya+Pradesh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-[#2B5B84] hover:text-[#0B1F3A] underline pt-0.5">
+                Get Directions on Google Maps ↗
+              </a>
             </div>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
+            <iframe
+              title="K A A S & COMPANY — Bagmugaliya, Bhopal Map"
+              src="https://maps.google.com/maps?q=Bagmugaliya,+Bhopal,+Madhya+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-64 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <!-- Direct Contact + Telegram QR Row -->
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#F4F8FC] border border-[#2B5B84]/20 flex flex-wrap items-center justify-between gap-4">
+            <div class="space-y-1">
+              <span class="block text-xs font-semibold text-[#2B5B84]">Phone / WhatsApp / Telegram</span>
+              <a href="tel:+919669546064" class="text-lg font-bold text-[#0B1F3A] hover:text-[#2B5B84] transition">+91 96695 46064</a>
+              <p class="text-xs text-slate-500">Mon – Sat • 10:00 AM – 7:00 PM</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="assets/images/telegram-qr.png" alt="Telegram QR Code" class="w-16 h-16 rounded-lg border border-slate-200 bg-white p-1 object-contain" onerror="this.style.display='none'" />
+              <span class="text-[11px] text-slate-500 leading-tight max-w-[90px]">Scan for Telegram</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Quick WhatsApp & Telegram Inquiry Form -->
+        <div class="lg:col-span-6 bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm card-light-navy">
+          <h3 class="text-xl font-bold text-[#0B1F3A] mb-1">Send a Quick Office Inquiry</h3>
+          <p class="text-xs text-slate-500 mb-6">Submitting opens a pre-filled WhatsApp or Telegram message directly to +91 96695 46064.</p>
+
+          <form id="inquiryForm" class="space-y-4">
             <div>
-              <label for="clientTopic" class="block text-xs font-semibold text-slate-600 mb-1">Subject</label>
-              <select id="clientTopic" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none">
+              <label for="clientName" class="block text-xs font-semibold text-slate-700 mb-1">Your Name</label>
+              <input id="clientName" type="text" required placeholder="Full Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none" />
+            </div>
+
+            <div>
+              <label for="clientTopic" class="block text-xs font-semibold text-slate-700 mb-1">Subject</label>
+              <select id="clientTopic" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none">
                 <option value="Income Tax / ITR">Income Tax / ITR</option>
                 <option value="GST Compliance">GST Compliance</option>
                 <option value="Audit & Assurance">Audit &amp; Assurance</option>
@@ -468,36 +575,45 @@
                 <option value="General Appointment">General Appointment</option>
               </select>
             </div>
-          </div>
-          <div>
-            <label for="clientMessage" class="block text-xs font-semibold text-slate-600 mb-1">Brief Note</label>
-            <textarea id="clientMessage" rows="3" required placeholder="How may we assist you?" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none"></textarea>
-          </div>
-          <button type="submit" class="px-6 py-3 rounded-xl bg-[#0F2942] text-white text-sm font-semibold hover:bg-[#173d61] transition">
-            Send via WhatsApp →
-          </button>
-        </form>
+
+            <div>
+              <label for="clientMessage" class="block text-xs font-semibold text-slate-700 mb-1">Brief Note</label>
+              <textarea id="clientMessage" rows="4" required placeholder="How may we assist you?" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:ring-2 focus:ring-[#2B5B84] focus:outline-none"></textarea>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button type="submit" class="flex-1 min-w-[170px] px-5 py-3 rounded-xl bg-[#0B1F3A] text-white text-sm font-semibold hover:bg-[#16355E] transition shadow-xs">
+                Send via WhatsApp →
+              </button>
+              <button type="button" id="sendTelegramBtn" class="flex-1 min-w-[170px] px-5 py-3 rounded-xl bg-[#2B5B84] text-white text-sm font-semibold hover:bg-[#224A6D] transition shadow-xs">
+                Send via Telegram →
+              </button>
+            </div>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-[#0F2942] text-slate-300 py-8 text-xs">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-      <p>&copy; <span id="currentYear"></span> K A A S &amp; COMPANY, Chartered Accountants, Bagmugaliya, Bhopal.</p>
-      <p class="text-slate-400">Information only — published in accordance with ICAI Website Guidelines.</p>
+  <footer class="bg-[#0B1F3A] text-slate-300 text-xs">
+    <div class="navy-dual-bar"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p>&copy; <span id="currentYear"></span> <strong class="text-white">K A A S</strong> <strong class="text-[#7FB3E3]">&amp; COMPANY</strong>, Chartered Accountants, Bagmugaliya, Bhopal.</p>
+      <p class="text-slate-400">For general information only — published in accordance with ICAI Website Guidelines.</p>
     </div>
   </footer>
 
-  <!-- Certificate Lightbox Modal -->
-  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-slate-900/85 backdrop-blur-sm flex items-center justify-center p-4">
+  <!-- Universal Lightbox Modal (Certificates & Office Location Photo) -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-[#0B1F3A]/85 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="relative max-w-3xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+      <div class="navy-dual-bar"></div>
       <div class="flex items-center justify-between px-5 py-3 border-b border-slate-200">
-        <h3 id="lightboxTitle" class="font-bold text-sm text-[#0F2942]">Certificate Preview</h3>
+        <h3 id="lightboxTitle" class="font-bold text-sm text-[#0B1F3A]">Preview</h3>
         <button id="closeLightbox" class="px-2.5 py-1 rounded-lg text-slate-600 hover:bg-slate-100 text-sm font-semibold">✕ Close</button>
       </div>
-      <div class="p-4 bg-slate-100 flex justify-center">
-        <img id="lightboxImg" src="" alt="Certificate Preview" class="max-h-[75vh] w-auto object-contain rounded-lg" />
+      <div class="p-4 bg-slate-50 flex justify-center">
+        <img id="lightboxImg" src="" alt="Enlarged Preview" class="max-h-[75vh] w-auto object-contain rounded-lg" />
       </div>
     </div>
   </div>
