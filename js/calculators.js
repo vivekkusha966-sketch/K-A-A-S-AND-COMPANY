@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const rowIgst = document.getElementById("rowIgst");
 
   function calculateGST() {
-    const amount = parseFloat(gstAmount.value) || 0;
+    const amount = Math.max(0, parseFloat(gstAmount.value) || 0);
     const rate = parseFloat(gstRate.value) || 0;
     const mode = gstMode.value;
     const supply = gstSupplyType.value;
@@ -66,8 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const stdDeduction = isSalariedEl.checked ? 75000 : 0;
     const taxable = Math.max(0, gross - stdDeduction);
 
-    // FY 2025-26 New Regime Slabs
-    let slabTax = 0;
     const slabs = [
       { limit: 400000, rate: 0 },
       { limit: 800000, rate: 0.05 },
@@ -78,11 +76,11 @@ document.addEventListener("DOMContentLoaded", () => {
       { limit: Infinity, rate: 0.3 },
     ];
 
+    let slabTax = 0;
     let prevLimit = 0;
     for (const slab of slabs) {
       if (taxable > prevLimit) {
-        const chunk = Math.min(taxable, slab.limit) - prevLimit;
-        slabTax += chunk * slab.rate;
+        slabTax += (Math.min(taxable, slab.limit) - prevLimit) * slab.rate;
         prevLimit = slab.limit;
       } else {
         break;
@@ -115,7 +113,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (el) el.addEventListener("input", calculateIncomeTax);
   });
 
-  // Initial calculations on load
   calculateGST();
   calculateIncomeTax();
 });
