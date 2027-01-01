@@ -1,7 +1,9 @@
 :root {
-  --navy-dark: #0b1f3a;
-  --navy-light: #2b5b84;
-  --navy-tint: #ebf3fa;
+  --navy-deep: #0f2a47;
+  --navy-main: #1e4e79;
+  --navy-light: #2e6da4;
+  --navy-soft: #ebf3fb;
+  --navy-border: #c5dcf2;
   --bg-white: #ffffff;
 }
 
@@ -10,49 +12,59 @@ body {
   background-color: var(--bg-white);
 }
 
-/* Dual-tone dark navy & light navy accent bar */
-.navy-dual-bar {
-  height: 4px;
-  background: linear-gradient(
-    90deg,
-    var(--navy-dark) 0%,
-    var(--navy-dark) 50%,
-    var(--navy-light) 50%,
-    var(--navy-light) 100%
-  );
+/* Full light-navy gradient used for Hero, Calculators & Footer */
+.navy-hero-bg {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-main) 52%, var(--navy-light) 100%);
 }
 
-/* Clean dual-tone underline beneath section headings */
+/* Full soft light-navy alternating section tint */
+.navy-band-soft {
+  background-color: var(--navy-soft);
+}
+
+/* Clean accent strip */
+.navy-accent-bar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--navy-deep) 0%, var(--navy-light) 100%);
+}
+
+/* Section heading underline */
 .navy-heading::after {
   content: "";
   display: block;
-  width: 68px;
+  width: 64px;
   height: 4px;
   margin-top: 8px;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--navy-dark) 55%, var(--navy-light) 55%);
+  background: linear-gradient(90deg, var(--navy-main) 0%, var(--navy-light) 100%);
 }
 
-/* Subtle architectural grid on white hero background */
-.hero-subtle-pattern {
-  background-image: radial-gradient(rgba(11, 31, 58, 0.06) 1px, transparent 1px);
-  background-size: 24px 24px;
+.navy-heading-white::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
 }
 
-/* Alternating dark navy and light navy card accents */
-.card-dark-navy {
-  border-top: 4px solid var(--navy-dark);
+/* Elevated card hover lift */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.card-light-navy {
-  border-top: 4px solid var(--navy-light);
+.hover-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -8px rgba(15, 42, 71, 0.14);
+  border-color: var(--navy-light);
 }
 
 /* Active due-date filter pill */
 .filter-btn.active {
-  background-color: var(--navy-dark);
+  background-color: var(--navy-main);
   color: #ffffff;
-  border-color: var(--navy-dark);
+  border-color: var(--navy-main);
 }
 
 /* Accessible focus outlines */
